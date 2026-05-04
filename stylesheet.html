@@ -1,0 +1,99 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Learning style sheet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+IE:wght@100..400&display=swap" rel="stylesheet">
+    <style>                                             <!--Internal css-->
+        .twod{
+            color:blue;
+
+        }
+        h3{
+            color:blueviolet;
+              
+        }
+ol:nth-child(2){
+    background-color: blanchedalmond;
+}
+       .oned{
+        margin: 60px;
+        padding:40px;
+        border: 10px solid black;
+
+
+       }
+       #para1{
+        color:rgb(222, 111, 130);
+       font-family: "Inter", sans-serif;
+        font-style: italic;
+        font-weight:900;
+        text-decoration:underline;
+        font: size 15px;
+        text-align:center;
+        border: 2px solid black;
+        box-shadow: 0 0 10px blue;
+       }
+
+    </style>
+    <link rel="stylesheet" href="first.css">                <!--external css-->
+ </head>
+ <body>
+ <h3>hey</h3>
+ <div>
+    <p id="para1">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Debitis vel atque cum voluptatem error ullam dolorum placeat tempore eius laboriosam amet, adipisci praesentium blanditiis autem necessitatibus architecto odit consequuntur optio dolore ratione quibusdam ad laudantium? Velit dignissimos quasi porro eos harum at, quis eligendi voluptatum magni repudiandae perferendis nihil. Aspernatur sed quisquam vitae saepe ut unde magni quos ullam impedit atque doloribus minima sit, quia, dolor esse velit voluptatibus nam commodi. Nisi fugit molestias laborum placeat, voluptate similique veniam illo totam exercitationem corrupti repudiandae! Modi autem esse quia dicta nesciunt, vel fuga laboriosam facilis eos praesentium non tenetur, molestiae dolorum.
+    </p>
+ </div>
+        <div class="oned" style="color:aqua;">          <!--inline css-->
+            <p>
+                &lt;p&gt; is para tag <br>
+                &copy; is copyright tag<br>
+
+            </p>
+        </div>
+        <div class="twod">
+            <hr>
+        
+           <pre>
+               <p> it      is to note that 
+
+
+                pre tag keeps the fromatting intact
+               </p>
+               <hr>
+           </pre>
+           <a href="first.html"> Click here</a>
+        </div>
+         <table>                                                                         <!--table tag-->
+            <TR>
+                <th >Name</th>
+                <th> class</th>
+            </TR>
+            <tr>
+                <td >farheen</td>
+                <td> 3rd sem</td>
+            </tr>
+            <tr>
+                <td > sakeena</td>
+                <td> 3rd sem</td>
+            </tr>
+        </table>
+        <div>
+            <p>
+        <ol type ="I" start="5" reversed >                                             <!--ordered list-->   
+            <LI>website</LI> 
+            <LI> webpage</LI>
+            <LI> browser</LI>
+        </ol>
+        </p>
+        </div>
+        <div id="nbsp">
+            <p> there are more ways to &nbsp; &nbsp; &nbsp;add space in html file such as using &amp;nbsp;</p>
+        </div>
+    </p>
+ </body>
+ </html>
